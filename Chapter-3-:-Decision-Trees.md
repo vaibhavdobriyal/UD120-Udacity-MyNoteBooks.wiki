@@ -1,5 +1,4 @@
-### your code goes here--now create 2 decision tree classifiers,
-Following is the sample code
+Following is the sample code to create decision trees
     
     from sklearn import tree
 	clf2=tree.DecisionTreeClassifier(min_samples_split=2)
