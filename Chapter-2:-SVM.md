@@ -1,3 +1,5 @@
+By the way brush up Python arrays in case you are new to Python.
+
 Summary - SVM (Support Vector Machine) does outlier correction and then classifies and then maximises the Margins.
 
 Play with C, Gamma and Kernel to present better and clearer Decision Surfaces - this may however lead to more overfitting.
