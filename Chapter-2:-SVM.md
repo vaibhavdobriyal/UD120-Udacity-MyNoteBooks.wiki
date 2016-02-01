@@ -25,3 +25,15 @@ The sample implementation code is here.
 
 Reducing the size of the dataset as expected reduces the time. 
 Further introducing C introduced optimisations of the time. For example for the dataset provided the time taken for one tenth of the training data set decreased when we introduced C values and increased it from 1.0 to 10000 but then at 100000 the value again dropped. 
+
+Notes to self (Stupid things in case you are not an expert in Python)
+These are ndarray and following methods may help you explore your arrays like the pred one
+
+    print(type(predict))
+    print((predict.shape))
+    print(predict.dtype)
+    
+    #Create a new array by iterating the result set and identifying if a value matches. The matched values are added
+    n = []
+    [n.append(e) for e in orig_Arrya if e == "condition to match"]
+    print(len(n))
