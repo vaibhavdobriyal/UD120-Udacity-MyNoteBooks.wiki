@@ -19,3 +19,5 @@ The sample implementation code is here.
 
     print(accuracy_score(labels_test,predict))
 
+Reducing the size of the dataset as expected reduces the time. 
+Further introducing C introduced optimisations of the time. For example for the dataset provided the time taken for one tenth of the training data set decreased when we introduced C values and increased it from 1.0 to 10000 but then at 100000 the value again dropped. 
