@@ -1,4 +1,6 @@
 By the way brush up Python arrays in case you are new to Python.
+[http://docs.scipy.org/doc/numpy/reference/arrays.ndarray.html](http://docs.scipy.org/doc/numpy/reference/arrays.ndarray.html)
+
 
 Summary - SVM (Support Vector Machine) does outlier correction and then classifies and then maximises the Margins.
 
