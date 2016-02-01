@@ -1,1 +1,1 @@
-Summary - SVM (Suppoer Vector Machine) maximises the Margins.
+Summary - SVM (Support Vector Machine) does outlier correction and then classifies and then maximises the Margins.
