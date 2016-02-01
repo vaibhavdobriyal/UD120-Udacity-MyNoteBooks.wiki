@@ -1,7 +1,7 @@
 ### your code goes here--now create 2 decision tree classifiers,
 Following is the sample code
-
-        from sklearn import tree
+    
+    from sklearn import tree
 	clf2=tree.DecisionTreeClassifier(min_samples_split=2)
 	clf50=tree.DecisionTreeClassifier(min_samples_split=50)
 	### one with min_samples_split=2 and one with min_samples_split=50
