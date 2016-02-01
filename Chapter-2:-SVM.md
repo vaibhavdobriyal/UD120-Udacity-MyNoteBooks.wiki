@@ -1,0 +1,1 @@
+Summary - SVM (Suppoer Vector Machine) maximises the Margins.
