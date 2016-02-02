@@ -26,7 +26,7 @@ I gave up!
 Instead I have relied on Pycharm which is able to run my program for now.
 
 Here is the code for Nearest Centroid
-from sklearn.neighbors.nearest_centroid import NearestCentroid
+        from sklearn.neighbors.nearest_centroid import NearestCentroid
 	clf = NearestCentroid()
 
 	t0 = time()
