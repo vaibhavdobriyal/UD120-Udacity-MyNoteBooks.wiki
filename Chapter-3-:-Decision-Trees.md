@@ -23,9 +23,9 @@ Following is the sample code to create decision trees
 
 Calculation Tip (Use Python Interpreter)
     >>> import math
-    >>> -0.5*math.log(0.5,2)-0.5*math.log(0.5,2) #indicates that Pi=0.5 and log(pi) where log base is 2
+   #indicates that Pi=0.5 and log(pi) where log base is 2
+    >>> -0.5*math.log(0.5,2)-0.5*math.log(0.5,2) 
     1.0
-    >>>
 
 ### Information Gain 
 Information Gain = Entropy(parent) - [weighted average]entropy(children)
