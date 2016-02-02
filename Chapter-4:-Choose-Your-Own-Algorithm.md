@@ -47,3 +47,6 @@ Here is the code for Nearest Centroid
 
 Want to read more Adaboost
 https://chrisjmccormick.wordpress.com/2013/12/13/adaboost-tutorial/
+
+## Adaboost and Random-Forest need more attention and will have to be parked for now.
+These are part of the ensemble 
