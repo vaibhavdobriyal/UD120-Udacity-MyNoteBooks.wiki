@@ -18,3 +18,15 @@ Following is the sample code to create decision trees
 	from sklearn.metrics import accuracy_score
 	acc_min_samples_split_2=accuracy_score(labels_test,predict2)
 	acc_min_samples_split_50=accuracy_score(labels_test,predict50)
+
+### Entropy - measure if impurity
+
+Calculation Tip (Use Python Interpreter)
+    >>> import math
+    >>> -0.5*math.log(0.5,2)-0.5*math.log(0.5,2) #indicates that Pi=0.5 and log(pi) where log base is 2
+    1.0
+    >>>
+
+### Information Gain 
+Information Gain = Entropy(parent) - [weighted average]entropy(children)
+Decision tree algorithm will try to maximise the information gain
