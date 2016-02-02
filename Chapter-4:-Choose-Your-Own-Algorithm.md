@@ -22,4 +22,5 @@ RuntimeError: _Python is not installed as a framework. The Mac OS X backend will
 This causes issue as the program will run only with the system Python and not with the virtual environment set up.
 http://matplotlib.org/faq/virtualenv_faq.html
 
-
+I gave up!
+Instead I have relied on Pycharm which is able to run my program for now.
