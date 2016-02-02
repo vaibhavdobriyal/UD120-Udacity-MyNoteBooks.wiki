@@ -21,7 +21,7 @@ Following is the sample code to create decision trees
 
 ### Entropy - measure if impurity
 
-Calculation Tip (Use Python Interpreter)
+Calculation Tip (Use Python Interpreter) (also run _from __future__ import division_ to do floating divisions)
     >>> import math
    #indicates that Pi=0.5 and log(pi) where log base is 2
     >>> -0.5*math.log(0.5,2)-0.5*math.log(0.5,2) 
@@ -30,3 +30,5 @@ Calculation Tip (Use Python Interpreter)
 ### Information Gain 
 Information Gain = Entropy(parent) - [weighted average]entropy(children)
 Decision tree algorithm will try to maximise the information gain
+
+
