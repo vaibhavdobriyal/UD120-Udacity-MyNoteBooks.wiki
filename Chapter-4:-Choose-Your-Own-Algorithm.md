@@ -44,3 +44,6 @@ Here is the code for Nearest Centroid
 	from sklearn.metrics import accuracy_score
 	accuracy_score(labels_test,predict)
 	print(accuracy_score(labels_test,predict))
+
+Want to read more Adaboost
+https://chrisjmccormick.wordpress.com/2013/12/13/adaboost-tutorial/
