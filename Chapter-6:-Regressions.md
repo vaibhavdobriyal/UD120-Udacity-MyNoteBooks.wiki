@@ -1,3 +1,14 @@
 Target = Slope (Input) + Intercept (Yeah Linear)
 
 y=mx+b
+
+RegressionQuiz.py code was not working and the method submitFit() required changes
+
+    def submitFit():
+    # all of the values in the returned dictionary are expected to be
+    # numbers for the purpose of the grader.
+    return {"networth":km_net_worth[0,0],
+            "slope":slope[0,0],
+            "intercept":intercept[0],
+            "stats on test":test_score,
+            "stats on training": training_score}
