@@ -18,3 +18,7 @@ Ordinary Least Squares (Used by sklearn linear regression)
 gradient decent
 
 Read more on these :)
+
+Summary - Regression vs. Supervised Classification
+
+0B8LDaGBU3yLsU042S2VzWHg3OEU
