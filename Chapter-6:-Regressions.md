@@ -23,3 +23,6 @@ Summary - Regression vs. Supervised Classification
 
 ![http://drive.google.com/uc?export=view&id=0B8LDaGBU3yLsU042S2VzWHg3OEU]
 
+## Regression 
+#score x,y - feature should not be run
+print "R square train", reg.score(feature_train,target_train)
