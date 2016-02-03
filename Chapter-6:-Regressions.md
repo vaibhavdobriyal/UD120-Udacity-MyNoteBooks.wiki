@@ -11,4 +11,10 @@ RegressionQuiz.py code was not working and the method submitFit() required chang
             "slope":slope[0,0],
             "intercept":intercept[0],
             "stats on test":test_score,
-            "stats on training": training_score}
+            "stats on training": training_score
+
+TODO - Minimising the sum of squared errors algorithms
+Ordinary Least Squares (Used by sklearn linear regression)
+gradient decent
+
+Read more on these :)
