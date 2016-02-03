@@ -21,4 +21,4 @@ Read more on these :)
 
 Summary - Regression vs. Supervised Classification
 
-![http://drive.google.com/uc?export=view&id=0B8LDaGBU3yLsU042S2VzWHg3OEU](Summary)
+[http://drive.google.com/uc?export=view&id=0B8LDaGBU3yLsU042S2VzWHg3OEU]
